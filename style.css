@@ -1,0 +1,10 @@
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ffb3d9,#ccb3ff);overflow:hidden}
+.page{display:none;height:100vh;justify-content:center;align-items:center;padding:20px}
+.page.active{display:flex}
+.card{max-width:600px;background:rgba(255,255,255,.25);padding:24px;border-radius:20px;text-align:center;backdrop-filter:blur(10px)}
+img{width:260px;border-radius:15px;margin:10px auto;display:block}
+button{padding:12px 24px;border:none;border-radius:30px;background:#ff4f99;color:#fff;cursor:pointer}
+#progress{position:fixed;top:10px;right:15px;color:#fff;font-weight:bold}
+.heart,.balloon{position:fixed;animation:up 8s linear infinite}
+.heart:before{content:'💖'}.balloon:before{content:'🎈'}
+@keyframes up{from{transform:translateY(110vh)}to{transform:translateY(-10vh)}}
